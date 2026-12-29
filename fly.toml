@@ -1,0 +1,43 @@
+# Edit the two CHANGE-ME values. Everything else is ready for production.
+app = "CHANGE-ME"                 # globally unique, e.g. "stephen-rag-api"
+primary_region = "CHANGE-ME"      # the Fly region closest to your Supabase project
+
+[build]
+
+[deploy]
+  strategy = "rolling"
+
+# Non-secret settings. Secrets (keys) are set with `fly secrets`, never here.
+[env]
+  ENVIRONMENT = "production"
+  CLIENT_IP_HEADER = "fly-client-ip"
+  ALLOWED_ORIGINS = "https://CHANGE-ME.vercel.app"
+  LLM_MODEL = "openrouter/free"   # copy the value from your .env
+  LLM_FALLBACKS = ""              # copy the value from your .env
+  DAILY_LLM_BUDGET = "40"
+  RATE_LIMIT_PER_MIN = "20"
+  MAX_CONCURRENT_QUERIES = "4"
+
+[http_service]
+  internal_port = 8000
+  force_https = true
+  auto_stop_machines = "off"      # always on: no cold starts, and in-process limits stay accurate
+  auto_start_machines = true
+  min_machines_running = 1
+
+  [http_service.concurrency]
+    type = "requests"
+    soft_limit = 25
+    hard_limit = 50
+
+  [[http_service.checks]]
+    grace_period = "60s"          # the embedding model loads at startup
+    interval = "30s"
+    method = "GET"
+    path = "/health"
+    protocol = "http"
+    timeout = "5s"
+
+[[vm]]
+  size = "shared-cpu-2x"
+  memory = "2048mb"

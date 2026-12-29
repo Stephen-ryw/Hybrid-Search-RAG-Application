@@ -1,0 +1,14 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+data/uv add fastapi "uvicorn[standard]" pydantic-settings supabase openai pypdf tiktoken
+.cache/
+.env
+secrets.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.cache/
+data/

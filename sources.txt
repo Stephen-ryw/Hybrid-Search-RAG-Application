@@ -1,0 +1,28 @@
+# Foundations
+https://arxiv.org/pdf/1706.03762
+https://arxiv.org/pdf/1810.04805
+https://arxiv.org/pdf/2005.14165
+https://arxiv.org/pdf/2001.08361
+https://arxiv.org/pdf/2302.13971
+# Retrieval and RAG
+https://arxiv.org/pdf/2005.11401
+https://arxiv.org/pdf/2004.04906
+https://arxiv.org/pdf/2310.11511
+https://arxiv.org/pdf/2004.12832
+https://arxiv.org/pdf/2307.03172
+# Agents
+https://arxiv.org/pdf/2210.03629
+https://arxiv.org/pdf/2302.04761
+https://arxiv.org/pdf/2303.11366
+# Training and alignment
+https://arxiv.org/pdf/2203.02155
+https://arxiv.org/pdf/2305.18290
+https://arxiv.org/pdf/2106.09685
+https://arxiv.org/pdf/2212.08073
+https://arxiv.org/pdf/2201.11903
+# Evaluation
+https://arxiv.org/pdf/2309.15217
+https://arxiv.org/pdf/2306.05685
+# Overviews
+https://en.wikipedia.org/wiki/Large_language_model
+https://en.wikipedia.org/wiki/Transformer_(deep_learning_architecture)

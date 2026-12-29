@@ -1,0 +1,8 @@
+data: {"type": "sources", "sources": [{"n": 1, "source": "https://arxiv.org/pdf/2106.09685", "page": 2, "snippet": "LoRA freezes the pretrained weights and injects trainable rank decomposition matrices into each layer of the Transformer."}, {"n": 2, "source": "https://en.wikipedia.org/wiki/Large_language_model", "page": null, "snippet": "Large language models are trained on vast text corpora and adapted with fine-tuning."}]}
+
+data: {"type": "token", "text": "I don't know based on the provided documents."}
+
+data: {"type": "sources", "sources": []}
+
+data: {"type": "done", "model": "model-a:free"}
+
